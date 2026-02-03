@@ -1,1 +1,2195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ MONTU | Swadeshi Sound Reinforcement - Professional Sound & Light Rentals</title>
+    <meta name="description" content="Professional sound & light solutions for weddings, clubs & corporate events. DJ equipment rentals, event booking, and sound reinforcement services in Pilibhit, Uttar Pradesh.">
+    <meta property="og:title" content="DJ MONTU | Swadeshi Sound Reinforcement">
+    <meta property="og:description" content="Professional sound & light solutions for weddings, clubs & corporate events.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "DJ MONTU (Swadeshi Sound Reinforcement)",
+        "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Near Station Road / Chune Wali Gali",
+            "addressLocality": "Pilibhit",
+            "addressRegion": "Uttar Pradesh",
+            "addressCountry": "India"
+        },
+        "telephone": "+919837580499",
+        "email": "djajeet.pbt@gmail.com",
+        "url": "https://djmontu.example.com",
+        "priceRange": "₹₹₹",
+        "openingHours": "Mo-Su 09:00-21:00",
+        "sameAs": [
+            "https://www.facebook.com/djmontu",
+            "https://www.instagram.com/djmontu"
+        ]
+    }
+    </script>
+    <style>
+        /* CSS Variables for Theming */
+        :root {
+            --primary: #ff3b6b;
+            --primary-dark: #e62e5d;
+            --secondary: #0ea5a4;
+            --secondary-dark: #0c8786;
+            --dark: #121212;
+            --darker: #0a0a0a;
+            --light: #f8f9fa;
+            --lighter: #ffffff;
+            --gray: #6c757d;
+            --gray-dark: #495057;
+            --border-radius: 12px;
+            --box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            --box-shadow-dark: 0 8px 30px rgba(0, 0, 0, 0.3);
+            --transition: all 0.3s ease;
+            --glass-bg: rgba(255, 255, 255, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --font-heading: 'Orbitron', sans-serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
 
+        .light-theme {
+            --primary: #0ea5a4;
+            --primary-dark: #0c8786;
+            --secondary: #ff3b6b;
+            --secondary-dark: #e62e5d;
+            --dark: #f8f9fa;
+            --darker: #e9ecef;
+            --light: #121212;
+            --lighter: #1a1a1a;
+            --gray: #868e96;
+            --gray-dark: #495057;
+            --glass-bg: rgba(0, 0, 0, 0.05);
+            --glass-border: rgba(0, 0, 0, 0.08);
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            transition: var(--transition);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            transform: translateY(0);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--primary-dark), var(--secondary-dark));
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .btn:hover:before, .btn:focus:before {
+            opacity: 1;
+        }
+
+        .btn:hover, .btn:focus {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover, .btn-outline:focus {
+            background: var(--primary);
+            color: white;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius);
+        }
+
+        /* Theme Toggle */
+        .theme-toggle {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .theme-toggle:hover {
+            transform: rotate(30deg);
+        }
+
+        .theme-toggle i {
+            font-size: 1.3rem;
+            color: var(--primary);
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1rem 0;
+            background: var(--darker);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .logo i {
+            margin-right: 0.5rem;
+            font-size: 1.8rem;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 0.5rem 0;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            transition: var(--transition);
+        }
+
+        nav a:hover:after, nav a.active:after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        /* Hero Slider */
+        .hero {
+            padding-top: 120px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slider-container {
+            position: relative;
+            height: 70vh;
+            min-height: 500px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow-dark);
+        }
+
+        .slider {
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 3rem;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+            color: white;
+        }
+
+        .slide-content h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .slide-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 1.5rem;
+        }
+
+        .slider-controls {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 10;
+        }
+
+        .slider-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .slider-dot.active {
+            background: var(--primary);
+            transform: scale(1.3);
+        }
+
+        .slider-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            transition: var(--transition);
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .slider-arrow:hover {
+            background: var(--primary);
+        }
+
+        .slider-arrow.prev {
+            left: 20px;
+        }
+
+        .slider-arrow.next {
+            right: 20px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        /* Quick Booking Strip */
+        .quick-booking {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 999;
+        }
+
+        .quick-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 59, 107, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 59, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 59, 107, 0); }
+        }
+
+        .quick-btn.call {
+            background: linear-gradient(45deg, #25d366, #128c7e);
+        }
+
+        .quick-btn.whatsapp {
+            background: linear-gradient(45deg, #25d366, #128c7e);
+            animation-delay: 1s;
+        }
+
+        .quick-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        .quick-tooltip {
+            position: absolute;
+            right: 70px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--darker);
+            color: var(--light);
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .quick-btn:hover .quick-tooltip {
+            opacity: 1;
+            right: 75px;
+        }
+
+        /* Rentals Section */
+        .rentals-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .rental-card {
+            background: var(--darker);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: var(--transition);
+            box-shadow: var(--box-shadow);
+            transform: perspective(1000px) rotateX(0) rotateY(0);
+            transform-style: preserve-3d;
+        }
+
+        .rental-card:hover {
+            transform: perspective(1000px) rotateX(2deg) rotateY(2deg) translateY(-10px);
+            box-shadow: var(--box-shadow-dark);
+        }
+
+        .rental-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .rental-content {
+            padding: 1.5rem;
+        }
+
+        .rental-content h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .rental-features {
+            margin: 1rem 0;
+        }
+
+        .rental-features li {
+            padding: 0.3rem 0;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .rental-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .rental-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin: 1rem 0;
+        }
+
+        /* DJ Setup Section */
+        .gear-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gear-item {
+            background: var(--darker);
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            transition: var(--transition);
+            box-shadow: var(--box-shadow);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .gear-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--box-shadow-dark);
+        }
+
+        .gear-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .gear-item h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .gear-specs {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-bottom: 1rem;
+        }
+
+        .pdf-download {
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        /* Packages Section */
+        .packages-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .package-card {
+            background: var(--darker);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            transition: var(--transition);
+            box-shadow: var(--box-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .package-card.popular {
+            border: 2px solid var(--primary);
+            transform: scale(1.05);
+        }
+
+        .package-card.popular:before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: 20px;
+            right: -35px;
+            background: var(--primary);
+            color: white;
+            padding: 0.3rem 3rem;
+            transform: rotate(45deg);
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .package-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .package-name {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .package-price {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .package-duration {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .package-features {
+            margin: 2rem 0;
+        }
+
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            padding-left: 1.8rem;
+        }
+
+        .package-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .package-features li.unavailable:before {
+            content: '✗';
+            color: var(--gray);
+        }
+
+        /* Gallery Section */
+        .gallery-container {
+            columns: 3 250px;
+            column-gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            margin-bottom: 1.5rem;
+            break-inside: avoid;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+            color: white;
+            opacity: 0;
+            transition: var(--transition);
+            transform: translateY(10px);
+        }
+
+        .gallery-item:hover .gallery-caption {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+
+        .lightbox.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: var(--border-radius);
+        }
+
+        .lightbox-caption {
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .lightbox-close:hover {
+            color: var(--primary);
+        }
+
+        .lightbox-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .lightbox-nav:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .lightbox-nav.prev {
+            left: -70px;
+        }
+
+        .lightbox-nav.next {
+            right: -70px;
+        }
+
+        /* Testimonials */
+        .testimonials-container {
+            max-width: 800px;
+            margin: 3rem auto 0;
+            position: relative;
+        }
+
+        .testimonial-slider {
+            overflow: hidden;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial-card {
+            min-width: 100%;
+            background: var(--darker);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: var(--box-shadow);
+            text-align: center;
+        }
+
+        .testimonial-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            overflow: hidden;
+            border: 3px solid var(--primary);
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-rating {
+            color: #ffc107;
+            margin-bottom: 0.5rem;
+        }
+
+        .testimonial-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .testimonial-dot.active {
+            background: var(--primary);
+            transform: scale(1.2);
+        }
+
+        /* About Section */
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .owner-image {
+            position: relative;
+        }
+
+        .owner-img {
+            width: 100%;
+            border-radius: 50%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: var(--transition);
+        }
+
+        .owner-img:hover {
+            transform: scale(1.03);
+        }
+
+        .years-badge {
+            position: absolute;
+            bottom: 20px;
+            right: 0;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: var(--darker);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            color: var(--light);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Contact Form */
+        .form-container {
+            max-width: 800px;
+            margin: 3rem auto 0;
+            background: var(--darker);
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            box-shadow: var(--box-shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.9rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: var(--light);
+            font-family: var(--font-body);
+            transition: var(--transition);
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255, 59, 107, 0.1);
+        }
+
+        .form-footer {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .success-message {
+            background: linear-gradient(45deg, #0ea5a4, #0c8786);
+            color: white;
+            padding: 1rem;
+            border-radius: var(--border-radius);
+            margin-top: 1.5rem;
+            text-align: center;
+            display: none;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Footer */
+        footer {
+            background: var(--darker);
+            padding: 4rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-about p {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links h3, .footer-contact h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .footer-links ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--primary);
+        }
+
+        .contact-info {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info li i {
+            margin-right: 0.8rem;
+            color: var(--primary);
+            font-size: 1.2rem;
+            width: 20px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 1024px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            .about-container { grid-template-columns: 1fr; }
+            .owner-image { max-width: 400px; margin: 0 auto; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 3rem 0; }
+            .slide-content { padding: 2rem; }
+            .slide-content h1 { font-size: 2rem; }
+            .slide-content p { font-size: 1rem; }
+            .hero-btns { flex-direction: column; }
+            .form-row { grid-template-columns: 1fr; }
+            .hamburger { display: block; }
+            nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--darker);
+                padding: 1rem;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            nav ul {
+                flex-direction: column;
+                gap: 0;
+            }
+            nav ul li {
+                width: 100%;
+            }
+            nav ul li a {
+                display: block;
+                padding: 1rem;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .package-card.popular { transform: scale(1); }
+            .lightbox-nav.prev { left: 10px; }
+            .lightbox-nav.next { right: 10px; }
+        }
+
+        @media (max-width: 640px) {
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.6rem; }
+            .slider-container { height: 60vh; min-height: 400px; }
+            .slider-arrow { width: 40px; height: 40px; font-size: 1rem; }
+            .theme-toggle { top: 80px; right: 10px; width: 40px; height: 40px; }
+            .quick-btn { width: 50px; height: 50px; font-size: 1.2rem; }
+            .form-container { padding: 1.5rem; }
+            .gallery-container { columns: 2 150px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-volume-up"></i>
+                DJ <span>MONTU</span>
+            </a>
+            
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#rentals">Rentals</a></li>
+                    <li><a href="#gear">DJ Setup & Gear</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="slider-container">
+                <div class="slider" id="heroSlider">
+                    <!-- Slides will be added via JavaScript -->
+                </div>
+                
+                <div class="slider-arrow prev" id="prevSlide">
+                    <i class="fas fa-chevron-left"></i>
+                </div>
+                <div class="slider-arrow next" id="nextSlide">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                
+                <div class="slider-controls" id="sliderDots">
+                    <!-- Dots will be added via JavaScript -->
+                </div>
+            </div>
+            
+            <div class="slide-content">
+                <h1>Book DJ Montu for Weddings, Clubs & Events</h1>
+                <p>Professional sound & light solutions for weddings, clubs & corporate events. Serving Pilibhit and surrounding areas with premium sound reinforcement since 1992.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn">Book Now</a>
+                    <a href="tel:+919837580499" class="btn btn-outline">Call / WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking Buttons -->
+    <div class="quick-booking">
+        <a href="tel:+919837580499" class="quick-btn call">
+            <i class="fas fa-phone"></i>
+            <span class="quick-tooltip">Call Now</span>
+        </a>
+        <a href="https://wa.me/919837580499?text=Hi%20DJ%20Montu,%20I%20would%20like%20to%20enquire%20about%20your%20services" target="_blank" class="quick-btn whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            <span class="quick-tooltip">WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- Rentals Section -->
+    <section id="rentals">
+        <div class="container">
+            <h2>Equipment Rentals</h2>
+            <p class="section-subtitle">High-quality sound, lighting, and backline equipment for all types of events</p>
+            
+            <div class="rentals-grid">
+                <!-- Sound Equipment -->
+                <div class="rental-card">
+                    <div class="rental-img" style="background-image: url('https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');"></div>
+                    <div class="rental-content">
+                        <h3>Sound Equipment</h3>
+                        <p>Professional PA systems, speakers, mixers, amplifiers, and microphones for crystal clear audio.</p>
+                        
+                        <ul class="rental-features">
+                            <li>Line Array Speaker Systems</li>
+                            <li>Professional Mixing Consoles</li>
+                            <li>Power Amplifiers</li>
+                            <li>Wireless Microphones</li>
+                            <li>Monitor Wedges</li>
+                        </ul>
+                        
+                        <div class="rental-price">Starting from ₹5,000/day</div>
+                        <button class="btn" onclick="scrollToForm('Sound Equipment')">Get Quote</button>
+                    </div>
+                </div>
+                
+                <!-- Lights Equipment -->
+                <div class="rental-card">
+                    <div class="rental-img" style="background-image: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');"></div>
+                    <div class="rental-content">
+                        <h3>Lighting Equipment</h3>
+                        <p>Dynamic lighting systems including moving heads, lasers, strobes, and intelligent lighting controls.</p>
+                        
+                        <ul class="rental-features">
+                            <li>Moving Head Lights</li>
+                            <li>LED Par Cans & Wash Lights</li>
+                            <li>Laser Systems</li>
+                            <li>Strobe Lights</li>
+                            <li>DMX Controllers</li>
+                        </ul>
+                        
+                        <div class="rental-price">Starting from ₹3,500/day</div>
+                        <button class="btn" onclick="scrollToForm('Lighting Equipment')">Get Quote</button>
+                    </div>
+                </div>
+                
+                <!-- Backlines -->
+                <div class="rental-card">
+                    <div class="rental-img" style="background-image: url('https://images.unsplash.com/photo-1526289034009-0240ddb68ce3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80');"></div>
+                    <div class="rental-content">
+                        <h3>Backlines</h3>
+                        <p>Complete backline setups including drums, guitars, keyboards, and amplifiers for live performances.</p>
+                        
+                        <ul class="rental-features">
+                            <li>Drum Kits with Cymbals</li>
+                            <li>Guitar & Bass Amplifiers</li>
+                            <li>Keyboard & Synthesizers</li>
+                            <li>DI Boxes & Processors</li>
+                            <li>Monitor Systems</li>
+                        </ul>
+                        
+                        <div class="rental-price">Starting from ₹7,000/day</div>
+                        <button class="btn" onclick="scrollToForm('Backline Equipment')">Get Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DJ Setup & Gear Section -->
+    <section id="gear" class="bg-dark">
+        <div class="container">
+            <h2>DJ Setup & Gear</h2>
+            <p class="section-subtitle">Professional DJ equipment for rent or purchase with the latest technology</p>
+            
+            <div class="gear-container">
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-sliders-h"></i>
+                    </div>
+                    <h4>DJ Mixers</h4>
+                    <p class="gear-specs">Pioneer DJM-900NXS2, Allen & Heath Xone, Denon Prime</p>
+                    <p>Professional 4-channel mixers with effects, EQ controls, and seamless transitions.</p>
+                </div>
+                
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-compact-disc"></i>
+                    </div>
+                    <h4>Media Players</h4>
+                    <p class="gear-specs">Pioneer CDJ-3000, Denon SC6000, Rekordbox compatible</p>
+                    <p>High-performance media players with touchscreen displays and extensive connectivity.</p>
+                </div>
+                
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h4>Monitor Speakers</h4>
+                    <p class="gear-specs">JBL PRX800, Mackie Thump, EV ZLX</p>
+                    <p>High-power active monitors for clear audio feedback during performances.</p>
+                </div>
+                
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h4>Headphones</h4>
+                    <p class="gear-specs">Sennheiser HD-25, Pioneer HDJ-X10, V-Moda Crossfade</p>
+                    <p>Professional DJ headphones with excellent sound isolation and durability.</p>
+                </div>
+                
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h4>Microphones</h4>
+                    <p class="gear-specs">Shure SM58, Sennheiser e945, Wireless Systems</p>
+                    <p>Dynamic and condenser microphones for vocals and MC performances.</p>
+                </div>
+                
+                <div class="gear-item">
+                    <div class="gear-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h4>Software & Controllers</h4>
+                    <p class="gear-specs">Rekordbox, Serato DJ Pro, Traktor Kontrol</p>
+                    <p>Latest DJ software with compatible controllers for digital mixing.</p>
+                </div>
+            </div>
+            
+            <div class="pdf-download">
+                <a href="#" class="btn">
+                    <i class="fas fa-download"></i> Download Complete Gear List (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages">
+        <div class="container">
+            <h2>Services & Packages</h2>
+            <p class="section-subtitle">Customizable packages for different event types and budgets</p>
+            
+            <div class="packages-container">
+                <!-- Basic Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3 class="package-name">Basic</h3>
+                        <div class="package-price">₹15,000</div>
+                        <div class="package-duration">Up to 4 hours</div>
+                    </div>
+                    
+                    <ul class="package-features">
+                        <li>Professional DJ with MC</li>
+                        <li>Basic Sound System (2x Speakers)</li>
+                        <li>Wireless Microphone</li>
+                        <li>Basic Lighting Setup</li>
+                        <li class="unavailable">Video Projection</li>
+                        <li class="unavailable">Special Effects</li>
+                    </ul>
+                    
+                    <button class="btn" onclick="scrollToForm('Basic Package')">Enquire Now</button>
+                </div>
+                
+                <!-- Standard Package -->
+                <div class="package-card popular">
+                    <div class="package-header">
+                        <h3 class="package-name">Standard</h3>
+                        <div class="package-price">₹25,000</div>
+                        <div class="package-duration">Up to 6 hours</div>
+                    </div>
+                    
+                    <ul class="package-features">
+                        <li>Professional DJ with MC</li>
+                        <li>Premium Sound System (4x Speakers)</li>
+                        <li>Wireless Microphones (2)</li>
+                        <li>Advanced Lighting Setup</li>
+                        <li>Basic Video Projection</li>
+                        <li class="unavailable">Special Effects</li>
+                    </ul>
+                    
+                    <button class="btn" onclick="scrollToForm('Standard Package')">Enquire Now</button>
+                </div>
+                
+                <!-- Premium Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3 class="package-name">Premium</h3>
+                        <div class="package-price">₹40,000</div>
+                        <div class="package-duration">Up to 8 hours</div>
+                    </div>
+                    
+                    <ul class="package-features">
+                        <li>2 Professional DJs with MC</li>
+                        <li>Premium Sound System (6x Speakers)</li>
+                        <li>Wireless Microphones (3)</li>
+                        <li>Full Lighting & Laser Show</li>
+                        <li>HD Video Projection</li>
+                        <li>Fog Machine & Special Effects</li>
+                    </ul>
+                    
+                    <button class="btn" onclick="scrollToForm('Premium Package')">Enquire Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2>Event Gallery</h2>
+            <p class="section-subtitle">Capturing memorable moments from our events</p>
+            
+            <div class="gallery-container">
+                <!-- Gallery items will be added via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <h2>Client Testimonials</h2>
+            <p class="section-subtitle">What our clients say about our services</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <!-- Testimonials will be added via JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls" id="testimonialDots">
+                    <!-- Dots will be added via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About DJ Montu</h2>
+            
+            <div class="about-container">
+                <div class="owner-image">
+                    <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="DJ Montu" class="owner-img">
+                    <div class="years-badge">Since 1992</div>
+                </div>
+                
+                <div class="about-content">
+                    <h3>Serving events since 1992 — Swadeshi Sound Reinforcement (DJ Montu)</h3>
+                    <p>With over 30 years of experience in the event industry, DJ Montu has become synonymous with quality sound reinforcement in Pilibhit and surrounding regions. What started as a small sound system rental business has grown into a full-service event solutions provider.</p>
+                    <p>Our commitment to using the latest technology combined with traditional reliability has made us the preferred choice for weddings, corporate events, club shows, and festivals across Uttar Pradesh.</p>
+                    <p>We believe in the "Swadeshi" philosophy - supporting local talent while delivering international quality standards. Every event is handled with personal attention to ensure your special occasion sounds and looks perfect.</p>
+                    
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> djajeet.pbt@gmail.com</p>
+                        <p><strong>Call/WhatsApp:</strong> +91 98375 80499</p>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <div class="container">
+            <h2>Book Now / Enquiry</h2>
+            <p class="section-subtitle">Get in touch for bookings, quotes, or any questions</p>
+            
+            <div class="form-container">
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="eventType">Event Type *</label>
+                            <select id="eventType" name="eventType" required>
+                                <option value="">Select Event Type</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="Corporate">Corporate Event</option>
+                                <option value="Birthday">Birthday Party</option>
+                                <option value="Club Show">Club Show</option>
+                                <option value="Festival">Festival</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Event Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Expected Guests</label>
+                            <input type="number" id="guests" name="guests" min="1">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select id="service" name="service">
+                            <option value="">Select Service</option>
+                            <option value="Sound Equipment">Sound Equipment Rental</option>
+                            <option value="Lighting Equipment">Lighting Equipment Rental</option>
+                            <option value="Backline Equipment">Backline Equipment Rental</option>
+                            <option value="DJ Services">DJ Services</option>
+                            <option value="Full Package">Full Event Package</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="venue">Event Venue</label>
+                        <input type="text" id="venue" name="venue" placeholder="Venue name or address">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message / Additional Requirements</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us more about your event..."></textarea>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <button type="submit" class="btn">Submit Enquiry</button>
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle"></i> Thank you! Your enquiry has been submitted. We'll contact you shortly.
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">DJ MONTU</div>
+                    <p>Professional sound & light solutions for weddings, clubs & corporate events. Serving Pilibhit and surrounding areas with premium sound reinforcement.</p>
+                    <p>Serving events since 1992 — Swadeshi Sound Reinforcement (DJ Montu).</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#rentals">Rentals</a></li>
+                        <li><a href="#gear">DJ Setup & Gear</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Near Station Road / Chune Wali Gali, Pilibhit, Uttar Pradesh, India</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 98375 80499</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+91 919837580499</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>djajeet.pbt@gmail.com</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/919837580499" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 DJ MONTU (Swadeshi Sound Reinforcement). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" id="lightboxClose">&times;</span>
+            <img src="" alt="" class="lightbox-img" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+            
+            <div class="lightbox-nav prev" id="lightboxPrev">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="lightbox-nav next" id="lightboxNext">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // DJ Montu Website - Main JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Theme Toggle
+            const themeToggle = document.getElementById('themeToggle');
+            const themeIcon = themeToggle.querySelector('i');
+            
+            // Check for saved theme preference
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            if (savedTheme === 'light') {
+                document.body.classList.add('light-theme');
+                themeIcon.className = 'fas fa-sun';
+            }
+            
+            themeToggle.addEventListener('click', function() {
+                document.body.classList.toggle('light-theme');
+                if (document.body.classList.contains('light-theme')) {
+                    localStorage.setItem('theme', 'light');
+                    themeIcon.className = 'fas fa-sun';
+                } else {
+                    localStorage.setItem('theme', 'dark');
+                    themeIcon.className = 'fas fa-moon';
+                }
+            });
+            
+            // Mobile Navigation
+            const hamburger = document.getElementById('hamburger');
+            const mainNav = document.getElementById('mainNav');
+            
+            hamburger.addEventListener('click', function() {
+                mainNav.classList.toggle('active');
+                hamburger.innerHTML = mainNav.classList.contains('active') 
+                    ? '<i class="fas fa-times"></i>' 
+                    : '<i class="fas fa-bars"></i>';
+            });
+            
+            // Close mobile nav when clicking a link
+            document.querySelectorAll('nav a').forEach(link => {
+                link.addEventListener('click', function() {
+                    mainNav.classList.remove('active');
+                    hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            
+            // Hero Slider
+            const sliderData = [
+                {
+                    image: 'https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    title: 'Professional Sound Reinforcement',
+                    description: 'Crystal clear audio for weddings, corporate events, and festivals'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1492684223066-dd23140edf6d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    title: 'Dynamic Lighting Solutions',
+                    description: 'Transform any venue with our state-of-the-art lighting systems'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    title: 'DJ Services & Entertainment',
+                    description: 'Keep the energy high with professional DJ sets for any occasion'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1577223625818-75bc1f2ac0e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    title: 'Complete Backline Rentals',
+                    description: 'Everything you need for live performances and band setups'
+                }
+            ];
+            
+            const heroSlider = document.getElementById('heroSlider');
+            const sliderDots = document.getElementById('sliderDots');
+            const prevSlide = document.getElementById('prevSlide');
+            const nextSlide = document.getElementById('nextSlide');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            
+            // Create slides and dots
+            sliderData.forEach((slide, index) => {
+                // Create slide
+                const slideElement = document.createElement('div');
+                slideElement.className = 'slide';
+                slideElement.style.backgroundImage = `url('${slide.image}')`;
+                slideElement.setAttribute('data-index', index);
+                heroSlider.appendChild(slideElement);
+                
+                // Create dot
+                const dot = document.createElement('div');
+                dot.className = 'slider-dot';
+                if (index === 0) dot.classList.add('active');
+                dot.setAttribute('data-index', index);
+                sliderDots.appendChild(dot);
+                
+                // Dot click event
+                dot.addEventListener('click', function() {
+                    goToSlide(index);
+                });
+            });
+            
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.slider-dot');
+            
+            // Initialize first slide
+            slides[0].classList.add('active');
+            
+            // Slide functions
+            function goToSlide(index) {
+                // Reset all slides and dots
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Set new active slide and dot
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                currentSlide = index;
+                
+                // Reset autoplay
+                resetAutoplay();
+            }
+            
+            function nextSlideFunc() {
+                let nextIndex = currentSlide + 1;
+                if (nextIndex >= slides.length) nextIndex = 0;
+                goToSlide(nextIndex);
+            }
+            
+            function prevSlideFunc() {
+                let prevIndex = currentSlide - 1;
+                if (prevIndex < 0) prevIndex = slides.length - 1;
+                goToSlide(prevIndex);
+            }
+            
+            function startAutoplay() {
+                slideInterval = setInterval(nextSlideFunc, 5000);
+            }
+            
+            function resetAutoplay() {
+                clearInterval(slideInterval);
+                startAutoplay();
+            }
+            
+            // Event listeners for arrows
+            nextSlide.addEventListener('click', nextSlideFunc);
+            prevSlide.addEventListener('click', prevSlideFunc);
+            
+            // Pause autoplay on hover
+            heroSlider.addEventListener('mouseenter', () => clearInterval(slideInterval));
+            heroSlider.addEventListener('mouseleave', startAutoplay);
+            
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') nextSlideFunc();
+                if (e.key === 'ArrowLeft') prevSlideFunc();
+            });
+            
+            // Start autoplay
+            startAutoplay();
+            
+            // Gallery
+            const galleryData = [
+                {
+                    image: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    caption: 'Wedding Lighting Setup'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    caption: 'Professional Sound System'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    caption: 'Club DJ Performance'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1526289034009-0240ddb68ce3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80',
+                    caption: 'Live Band Backline'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1492684223066-dd23140edf6d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    caption: 'Festival Stage Setup'
+                },
+                {
+                    image: 'https://images.unsplash.com/photo-1577223625818-75bc1f2ac0e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+                    caption: 'Corporate Event Audio'
+                }
+            ];
+            
+            const galleryContainer = document.querySelector('.gallery-container');
+            let currentImageIndex = 0;
+            
+            // Create gallery items
+            galleryData.forEach((item, index) => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.setAttribute('data-index', index);
+                
+                galleryItem.innerHTML = `
+                    <img src="${item.image}" alt="${item.caption}" loading="lazy">
+                    <div class="gallery-caption">${item.caption}</div>
+                `;
+                
+                galleryContainer.appendChild(galleryItem);
+                
+                // Click event for lightbox
+                galleryItem.addEventListener('click', () => openLightbox(index));
+            });
+            
+            // Lightbox functionality
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const lightboxClose = document.getElementById('lightboxClose');
+            const lightboxPrev = document.getElementById('lightboxPrev');
+            const lightboxNext = document.getElementById('lightboxNext');
+            
+            function openLightbox(index) {
+                currentImageIndex = index;
+                updateLightbox();
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            function closeLightbox() {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+            
+            function updateLightbox() {
+                const currentImage = galleryData[currentImageIndex];
+                lightboxImg.src = currentImage.image;
+                lightboxImg.alt = currentImage.caption;
+                lightboxCaption.textContent = currentImage.caption;
+            }
+            
+            function nextImage() {
+                currentImageIndex = (currentImageIndex + 1) % galleryData.length;
+                updateLightbox();
+            }
+            
+            function prevImage() {
+                currentImageIndex = (currentImageIndex - 1 + galleryData.length) % galleryData.length;
+                updateLightbox();
+            }
+            
+            // Lightbox event listeners
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxNext.addEventListener('click', nextImage);
+            lightboxPrev.addEventListener('click', prevImage);
+            
+            // Close lightbox when clicking outside image
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+            
+            // Keyboard navigation for lightbox
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('active')) return;
+                
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowRight') nextImage();
+                if (e.key === 'ArrowLeft') prevImage();
+            });
+            
+            // Testimonials Carousel
+            const testimonialData = [
+                {
+                    name: 'Rajesh Sharma',
+                    event: 'Wedding Reception',
+                    text: 'DJ Montu made our wedding reception unforgettable! The sound was crystal clear and the lighting created the perfect ambiance. Highly recommended!',
+                    rating: 5
+                },
+                {
+                    name: 'Priya Singh',
+                    event: 'Corporate Annual Day',
+                    text: 'Professional setup, on-time delivery, and excellent service. Our corporate event was a huge success thanks to their amazing sound and lighting.',
+                    rating: 5
+                },
+                {
+                    name: 'Amit Verma',
+                    event: 'Birthday Party',
+                    text: 'The DJ kept the energy high all night and the sound system was powerful without being overwhelming. Will definitely book again!',
+                    rating: 5
+                },
+                {
+                    name: 'Neha Gupta',
+                    event: 'Club Night',
+                    text: 'As a club owner, I appreciate professional equipment that can handle heavy usage. DJ Montu\'s gear is top-notch and reliable.',
+                    rating: 4
+                }
+            ];
+            
+            const testimonialTrack = document.getElementById('testimonialTrack');
+            const testimonialDots = document.getElementById('testimonialDots');
+            let currentTestimonial = 0;
+            
+            // Create testimonials
+            testimonialData.forEach((testimonial, index) => {
+                // Create testimonial card
+                const testimonialCard = document.createElement('div');
+                testimonialCard.className = 'testimonial-card';
+                
+                // Generate star rating HTML
+                let starsHtml = '';
+                for (let i = 0; i < 5; i++) {
+                    starsHtml += i < testimonial.rating 
+                        ? '<i class="fas fa-star"></i>' 
+                        : '<i class="far fa-star"></i>';
+                }
+                
+                testimonialCard.innerHTML = `
+                    <div class="testimonial-avatar">
+                        <img src="https://i.pravatar.cc/150?img=${index + 10}" alt="${testimonial.name}">
+                    </div>
+                    <div class="testimonial-text">"${testimonial.text}"</div>
+                    <div class="testimonial-author">${testimonial.name}</div>
+                    <div class="testimonial-event">${testimonial.event}</div>
+                    <div class="testimonial-rating">${starsHtml}</div>
+                `;
+                
+                testimonialTrack.appendChild(testimonialCard);
+                
+                // Create dot
+                const dot = document.createElement('div');
+                dot.className = 'testimonial-dot';
+                if (index === 0) dot.classList.add('active');
+                dot.setAttribute('data-index', index);
+                testimonialDots.appendChild(dot);
+                
+                // Dot click event
+                dot.addEventListener('click', function() {
+                    goToTestimonial(index);
+                });
+            });
+            
+            const testimonialCards = document.querySelectorAll('.testimonial-card');
+            const testimonialDotsAll = document.querySelectorAll('.testimonial-dot');
+            
+            function goToTestimonial(index) {
+                // Update track position
+                testimonialTrack.style.transform = `translateX(-${index * 100}%)`;
+                
+                // Update active dot
+                testimonialDotsAll.forEach(dot => dot.classList.remove('active'));
+                testimonialDotsAll[index].classList.add('active');
+                
+                currentTestimonial = index;
+            }
+            
+            // Auto-rotate testimonials
+            let testimonialInterval = setInterval(() => {
+                let nextIndex = (currentTestimonial + 1) % testimonialData.length;
+                goToTestimonial(nextIndex);
+            }, 6000);
+            
+            // Pause on hover
+            testimonialTrack.addEventListener('mouseenter', () => {
+                clearInterval(testimonialInterval);
+            });
+            
+            testimonialTrack.addEventListener('mouseleave', () => {
+                testimonialInterval = setInterval(() => {
+                    let nextIndex = (currentTestimonial + 1) % testimonialData.length;
+                    goToTestimonial(nextIndex);
+                }, 6000);
+            });
+            
+            // Booking Form
+            const bookingForm = document.getElementById('bookingForm');
+            const successMessage = document.getElementById('successMessage');
+            
+            bookingForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Simple validation
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                
+                if (!name || !phone) {
+                    alert('Please fill in all required fields (Name and Phone)');
+                    return;
+                }
+                
+                // In a real implementation, you would send this data to a server
+                console.log('Form submitted:', {
+                    name: name,
+                    phone: phone,
+                    email: document.getElementById('email').value,
+                    eventType: document.getElementById('eventType').value,
+                    date: document.getElementById('date').value,
+                    guests: document.getElementById('guests').value,
+                    service: document.getElementById('service').value,
+                    venue: document.getElementById('venue').value,
+                    message: document.getElementById('message').value
+                });
+                
+                // Show success message
+                successMessage.classList.add('show');
+                
+                // Reset form
+                bookingForm.reset();
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+            });
+            
+            // Set minimum date to today
+            const dateInput = document.getElementById('date');
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.min = today;
+            
+            // Card tilt effect
+            const rentalCards = document.querySelectorAll('.rental-card');
+            
+            rentalCards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    
+                    const rotateY = (x - centerX) / 25;
+                    const rotateX = (centerY - y) / 25;
+                    
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-10px)`;
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    if (href === '#') return;
+                    
+                    e.preventDefault();
+                    const targetElement = document.querySelector(href);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Update active nav link on scroll
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('section');
+                const navLinks = document.querySelectorAll('nav a');
+                
+                let currentSection = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${currentSection}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+            
+            // Initialize with active nav link
+            window.dispatchEvent(new Event('scroll'));
+        });
+        
+        // Global function to scroll to form with service pre-selected
+        function scrollToForm(service) {
+            const form = document.getElementById('contact');
+            const serviceSelect = document.getElementById('service');
+            
+            // Scroll to form
+            window.scrollTo({
+                top: form.offsetTop - 80,
+                behavior: 'smooth'
+            });
+            
+            // Pre-select the service
+            if (service) {
+                for (let i = 0; i < serviceSelect.options.length; i++) {
+                    if (serviceSelect.options[i].text === service) {
+                        serviceSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+            
+            // Focus on name field
+            document.getElementById('name').focus();
+        }
+    </script>
+</body>
+</html>
